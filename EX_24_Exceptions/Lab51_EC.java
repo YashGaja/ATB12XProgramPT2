@@ -1,0 +1,14 @@
+package EX_24_Exceptions;
+
+public class Lab51_EC {
+    public static void main(String[] args){
+        try{
+            String ip = args[0]; //java.lang.ArrayIndexOutOfBoundException
+            int a =Integer.parseInt(ip); //NumberFormationException
+            int b = 100/a;  //ArithmeticException
+            System.out.println(b);
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        }
+    }
+}

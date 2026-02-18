@@ -1,0 +1,17 @@
+package EX_27_Framework.List;
+
+import java.util.*;
+
+public class Lab71_LL_List {
+    public static void main(String[] args) {
+//        List mylist  = new ArrayList();
+        List mylist  = new LinkedList();
+        mylist.add(1);
+        mylist.add(2);
+        mylist.add(3);
+        mylist.add(4);
+        mylist.add(4);
+        System.out.println(mylist);
+    }
+
+}
